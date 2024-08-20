@@ -1,7 +1,6 @@
 # MFC_ClientDlg
 
 ### ⚙ 하위 다이얼 로그 생성
-### 📄Code
 
 <details>
     <summary> 하위 다이얼 로그 생성 코드 </summary>
@@ -84,7 +83,6 @@ void CMFCClientDlg::CreateMainWindow()
 </details>
 
 ### ⚙ 클라이언트의 메시지 처리
-### 📄Code
 
 <details>
     <summary> 클라이언트 메시지 처리 코드 </summary>
@@ -160,7 +158,6 @@ afx_msg LRESULT CMFCClientDlg::OnMsgRemoveId(WPARAM wParam, LPARAM lParam)
 </details>
 
 ### ⚙ 대화 내용 저장 및 불러오기
-### 📄Code
 
 <details>
     <summary> 대화 내용 저장 및 불러오기 코드 </summary>
@@ -224,7 +221,6 @@ void CMFCClientDlg::OnMenuFileExport()
 </details>
 
 ### ⚙ 프로필 사진 설정
-### 📄Code
 
 <details>
     <summary> 프로필 사진 설정 코드 </summary>
