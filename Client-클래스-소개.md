@@ -1,6 +1,5 @@
 # Client
 ### ⚙ 서버와 연결 및 데이터 송수신
-### 📄 코드
 
 <details>
     <summary> 데이터 수신 코드 </summary>
@@ -147,7 +146,6 @@ bool Client::Send(const char* buf, const size_t& size)
 </details>
 
 ### ⚙ 다양한 패킷 처리 및 MFC 컨트롤과 서버 사이의 데이터 중계
-### 📄 코드
 
 <details>
     <summary> 다양한 패킷 처리 코드 </summary>
