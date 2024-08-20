@@ -1,5 +1,3 @@
-# MFC_ClientDlg
-
 ### ⚙ 하위 다이얼 로그 생성
 
 <details>
